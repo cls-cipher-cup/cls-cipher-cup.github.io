@@ -1040,6 +1040,7 @@ Play fair, or don't play. ☜(ﾟヮﾟ☜)
       const html = document.documentElement;
 
       const navHome = $("navHome");
+      const ENABLE_SCROLL_CUE = false;
       const scrollCue = $("scrollCue");
       const sections = [...document.querySelectorAll("main > section[id]")];
       const navLinks = [...document.querySelectorAll(".nav-links a[data-section]")];
@@ -1090,13 +1091,14 @@ Play fair, or don't play. ☜(ﾟヮﾟ☜)
         return window.scrollY < Math.max(40, home.offsetHeight * 0.12);
       }
       function enableHomeSnap(enabled) {
-        html.classList.toggle("home-snap", enabled);
+        html.classList.toggle("home-snap", ENABLE_SCROLL_CUE && enabled);
       }
       function updateHomeSnap() {
         enableHomeSnap(isHomeAtTop());
       }
 
       window.addEventListener("wheel", event => {
+        if (!ENABLE_SCROLL_CUE) return;
         if (reduceMotion || homeWheelLocked || !isHomeAtTop()) return;
         if (Math.abs(event.deltaY) < 8) return;
         if (event.deltaY <= 0) return;
@@ -1123,7 +1125,9 @@ Play fair, or don't play. ☜(ﾟヮﾟ☜)
         if (!target) return;
         target.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
       }
-
+      if (!ENABLE_SCROLL_CUE) {
+        scrollCue.style.display = "none";
+      }
       scrollCue.addEventListener("click", () => scrollToSection("overview"));
       navHome.addEventListener("click", () => scrollToSection("home"));
       navLinks.forEach(link => {
