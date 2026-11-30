@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-10-28T14:58:08.351Z",
+  "updatedAt": "2026-11-30T12:18:32.411Z",
   "schoolYears": [
     "26-27"
   ],
@@ -64,6 +64,37 @@
           "hint": "1: This ciphertext uses only half of the typical RLE — only one of the [REDACTED] is compressed.; 2: After expanding, how many bits should each character be?",
           "mediaUrl": "",
           "sig": "PU9Qj8OwaYXw212eseNonEN0+uZ5gvxU+GgBT0lMMf8fTDG22Yf4reiwxUr6RW0o"
+        }
+      ]
+    },
+    {
+      "schoolYear": "26-27",
+      "year": 2026,
+      "month": 12,
+      "monthName": "December",
+      "theme": "Riemann",
+      "endAt": "2026-12-31T23:59:00+08:00",
+      "googleFormUrl": "https://docs.google.com/forms/d/e/1FAIpQLSej2OK-jtk9oUPVDfJ6PC1bLJsUQjy6NGW2q6f4THbRs9_mzA/viewform?usp=dialog",
+      "published": true,
+      "basePath": "26-27/Dec",
+      "levels": [
+        {
+          "ciphertext": "1859年，伯恩哈德·黎曼 (Bernhard Riemann) 在論文中留下了一個關於素數分佈的世紀猜想。如今，我們在一位數學家的遺留硬碟中發現了這張軌跡圖，以及三段密文。\n「…… 對於 ζ(½ + ti)，隨著 t 的增長，函數值會一次又一次地回到原點。數██穿過原點的次數，連接虛██整數██作為██，解開██的真相 …… 」",
+          "hint": "請使用 https://www.geogebra.org/m/T47QECTP 獲取答案",
+          "mediaUrl": "https://i.ibb.co/6ccTDF7C/image-20.png",
+          "sig": "5pDFj6r1JTHqhsnB0PJl6BPKjnu5gWKrB/eLi0VCnrENexHpGsglhytgmM/Dhhhs"
+        },
+        {
+          "ciphertext": "「(+4, –1) (0, +3) (+2,–3) (–1, +3) (+2,–1)」",
+          "hint": "Refer to Q1 [1421253032]; (→,↓)",
+          "mediaUrl": "https://i.ibb.co/LFFVwp6/bifid.jpg",
+          "sig": "knT0BXq1c+GqrUjr9IQ/4jXOMpKk8B/2kCbWT3at0gaeVgMQZZvs8FngRMevI7OQ"
+        },
+        {
+          "ciphertext": "「…… 11月20日，困擾世界 167 年的難題，或許終於要畫上句號。編譯器最終輸出了\"AQEID\"，不過好像被某種雜訊干擾了……」",
+          "hint": "依序剔█所有 [Q2] 數字對應位置███",
+          "mediaUrl": "",
+          "sig": "KuKAaF2uECyJcxdxYfjljl/2D2AMafDHngD4B1uHKXCi4eNIQUnP1axHZNcizhAh"
         }
       ]
     }
