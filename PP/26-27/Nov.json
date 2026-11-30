@@ -1,0 +1,18 @@
+{
+  "theme": "./rEVErSE/.",
+  "year": 2026,
+  "levels": [
+    {
+      "text": "密文：EEɹEE, ∃EEEE, EEEEW, EEEOE, ESEEE\n提示：▦, ↺, ↘ (Case Sensitive)\n\n將密文EEɹEE, ∃EEEE, EEEEW, EEEOE, ESEEE組成5×5矩陣，得到：\nEEɹEE\n∃EEEE\nEEEEW\nEEEOE\nESEEE\n根據提示↘️重新排列矩陣，得到：\n∃EEEE\nESEEE\nEEɹEE\nEEEOE\nEEEEW\n倒轉矩陣即可得到明文一：MOrSE",
+      "images": []
+    },
+    {
+      "text": "密文：Understand \"Cryptography\"\n提示：?/?/?/?/-/---/?/?/?/?/..../?\n\n將Cryptography轉成摩斯電碼，根據提示以十一個/分隔。\n明文二：-.-./.-./-.--/.--./-/---/--./.-./.-/.--./..../-.--",
+      "images": []
+    },
+    {
+      "text": "密文：5∃∃∃∃, ∃4∃∃∃, ∃∃3∃∃, ∃∃∃2∃, ∃∃∃∃1\n提示：Look familiar? ∃? E? Numbers are the indexes. (Case Sensitive)\n\n將密文5∃∃∃∃, ∃4∃∃∃, ∃∃3∃∃, ∃∃∃2∃, ∃∃∃∃1組成5×5矩陣，得到：\n5∃∃∃∃\n∃4∃∃∃\n∃∃3∃∃\n∃∃∃2∃\n∃∃∃∃1\n根據提示將矩陣旋轉180°，注意到矩陣與密文一的矩陣相同，依照順序得到明文二：ESrOM。\n轉成摩斯電碼得到：./.../.-./---/--",
+      "images": []
+    }
+  ]
+}
