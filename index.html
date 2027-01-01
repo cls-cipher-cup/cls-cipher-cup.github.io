@@ -1040,7 +1040,7 @@ Play fair, or don't play. ☜(ﾟヮﾟ☜)
       const html = document.documentElement;
 
       const navHome = $("navHome");
-      const ENABLE_SCROLL_CUE = false;
+      const ENABLE_SCROLL_CUE = true; /*Disable this if content too long*/
       const scrollCue = $("scrollCue");
       const sections = [...document.querySelectorAll("main > section[id]")];
       const navLinks = [...document.querySelectorAll(".nav-links a[data-section]")];
